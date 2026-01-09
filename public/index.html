@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Sync Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Spotify Sync Player</h1>
+
+        <div id="login-section">
+            <p>Log in with Spotify to start listening.</p>
+            <a href="/login" class="btn">Login with Spotify</a>
+        </div>
+
+        <div id="player-section" style="display: none;">
+            <div class="status-bar">
+                <p id="connection-status">Connecting to Spotify...</p>
+                <p id="device-info"></p>
+            </div>
+
+            <div class="current-track">
+                <img id="album-art" src="" alt="Album Art" />
+                <div class="track-info">
+                    <h2 id="track-name">Waiting for music...</h2>
+                    <p id="artist-name"></p>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="toggle-play" class="btn-control">Play/Pause</button>
+                <button id="transfer-btn" class="btn">Listen Here (Transfer Playback)</button>
+            </div>
+
+            <div id="remote-status">
+                <p>Currently playing on: <span id="current-device-name">Unknown</span></p>
+                <button id="sync-btn" class="btn-secondary">Check Status</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://sdk.scdn.co/spotify-player.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

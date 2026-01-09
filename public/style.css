@@ -1,0 +1,100 @@
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background-color: #181818;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 60px rgba(0,0,0,0.5);
+    max-width: 400px;
+    width: 100%;
+}
+
+h1 {
+    color: #1db954;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background-color: #1db954;
+    color: white;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 500px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+    display: inline-block;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background-color: #1ed760;
+}
+
+.btn-secondary {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 500px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-control {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 10px 20px;
+    border-radius: 500px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.current-track {
+    margin: 20px 0;
+}
+
+#album-art {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.track-info {
+    margin-top: 15px;
+}
+
+#track-name {
+    margin: 0;
+    font-size: 1.2em;
+}
+
+#artist-name {
+    margin: 5px 0;
+    color: #b3b3b3;
+}
+
+#remote-status {
+    margin-top: 20px;
+    font-size: 0.9em;
+    color: #b3b3b3;
+}
+
+.status-bar {
+    font-size: 0.8em;
+    color: #555;
+    margin-bottom: 10px;
+}
